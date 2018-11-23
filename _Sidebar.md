@@ -1,2 +1,2 @@
-# Sidebar
+# Pages
 [Design](Design)
