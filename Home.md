@@ -1,5 +1,7 @@
 # Sensei Workshop
 
+* [Design](Design)
+
 ## Branding
 
 Description
