@@ -57,3 +57,31 @@ Each lesson in the series build understanding. It is recommended that as you vis
 * Web 4 - CSS
 * PHP 1 - Views
 * PHP 2 - Data
+
+
+## Project Lesson Ideas
+
+### WWW Projects
+
+* Web Hosting
+* HTML Pages
+* CSS Pages
+* Bootstrap
+
+### PHP Projects
+
+* Templates
+* Notes App
+* Blog App
+* Slide Show App
+
+### Python Projects
+
+* Web Hosting
+* Python Pages
+* Notes App
+* Blog App
+* Slide Show App
+* Photo Gallery
+* Chat Room
+
