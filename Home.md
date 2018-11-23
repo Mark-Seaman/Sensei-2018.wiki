@@ -2,6 +2,7 @@
 
 * [Design](Design)
 * [Development Plans](Development)
+* [Workshop Project Lessons](Projects)
 
 
 # Sensei Workshop
