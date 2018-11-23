@@ -1,54 +1,63 @@
-# Sensei Workshop
+# Sensei Workshop Design Ideas
+
+App = Data + Views
+
+Building applications is a matter of defining the right data structures and
+the views that allow you work with the data. 
+
+This page provides an overview of how the Sensei Workshop code is constructed.
 
 
-## Branding
+## Data
 
-### Description
+The following key datatypes form the backbone of the app
 
-Programming is only learned by programming.  A project provides the best way
-to focus all activities on producing a result quickly. Apply your knowledge
-immediately.
-
-### Slogans
-
-* Online Courseware
-* Cooperative Learning
-* Shared Learning
-* Discover Together
-* Project Sharing
-* Learn by Doing
-* Interactive Learning
-* Rapid App Development
-
-### Philosophy
-
-* Hands-on cooperative learning
-* Real-time interactions
-* Produce valuable results
-* Quick wins
+* Student - name, email
+* Project - name, slides, date
+* Team - project, date
+* Member - team
+* Workshop - team
+* Message - member, sender, text
 
 
-## Project Lessons Content
+## Views
 
-### WWW Projects
+These views create the user experience (UX) for the app
 
-* Web Hosting
-* HTML Pages
-* CSS Pages
+* Home - overview of process
+* Workshop - windows for team
+* Slides - serve as workshop guide
+* Whiteboards
+    * MyView - share message or URL with others, click to edit
+    * YourView - shared with me, click to browse
+* Review
+    * Request review
+    * Scorecard (page, designer, reviewer, score, requirements, notes)
+    * Feedback
+    * Cooperative & Helpful
+* Workshop List - New, Join
+* Register
 
-### Python Projects
 
-* Templates
-* Notes App
-* Blog App
-* Slide Show App
+## Milestones
 
-### Python Projects
+* Workshop Window
+    * Show slides
+    * Pop-up windows at bottom of view
+    * Render YourView
+    * Edit MyView
+    * Render MyView
 
-* Web Hosting
-* Python Pages
-* Notes App
-* Blog App
-* Slide Show App
-* Photo Gallery
-* Chat Room
+* Students
+    * Register new student
+    * Start Workshop
+    * Join Workshop
+    * End Workshop
+
+* Review
+    * Request review
+    * Scorecard
+    * Feedback
+    * Evaluation
+
+
