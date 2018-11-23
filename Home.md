@@ -2,15 +2,18 @@
 
 * [Design](Design)
 
+# Sensei Workshop
+
+
 ## Branding
 
-Description
+### Description
 
 Programming is only learned by programming.  A project provides the best way
 to focus all activities on producing a result quickly. Apply your knowledge
 immediately.
 
-Slogans
+### Slogans
 
 * Online Courseware
 * Cooperative Learning
@@ -21,7 +24,7 @@ Slogans
 * Interactive Learning
 * Rapid App Development
 
-Philosophy
+### Philosophy
 
 * Hands-on cooperative learning
 * Real-time interactions
@@ -31,20 +34,20 @@ Philosophy
 
 ## Project Lessons Content
 
-WWW Projects
+### WWW Projects
 
 * Web Hosting
 * HTML Pages
 * CSS Pages
 
-Python Projects
+### Python Projects
 
 * Templates
 * Notes App
 * Blog App
 * Slide Show App
 
-Python Projects
+### Python Projects
 
 * Web Hosting
 * Python Pages
