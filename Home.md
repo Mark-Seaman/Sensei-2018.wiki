@@ -1,6 +1,8 @@
 # Sensei Workshop
 
 * [Design](Design)
+* [Development Plans](Development)
+
 
 # Sensei Workshop
 
