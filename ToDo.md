@@ -6,6 +6,7 @@ For this project to thrive we need to develop three pillars.
 
 Our goal is to build an organization of people that are interested in being involved in this project.
 
+**Levels of Involvement**
 Involvement could take on many forms.  We desire to increase involvement by adding new methods of engagement
 
 * Prospects willing to be informed
@@ -16,7 +17,7 @@ Involvement could take on many forms.  We desire to increase involvement by addi
 * Marketeers that have contributed ideas for marketing
 * Advocates that have helped us connect with groups of people
 
-Next Steps
+**Next Steps**
 
 * Branding and naming plan
 * Identify audience
@@ -28,7 +29,7 @@ Next Steps
 An application will support this project.  Initial hosting will be done through the MyBook application infrastructure
 to save cost.
 
-Next Steps
+**Next Steps**
 
 * Design collaboration workflow
 * Create initial UX experience
@@ -41,7 +42,7 @@ Next Steps
 Project content is delivered as an interactive slideshow.  The project content quality is critical to the
 success of this project.
 
-Next Steps
+**Next Steps**
 
 * Review content for first projects
 * Ben test for projects (Git-1, Web-1)
