@@ -1,6 +1,6 @@
 # Sensei Workshop Design Ideas
 
-App = Data + Views
+**App = Data + Views**
 
 Building applications is a matter of defining the right data structures and
 the views that allow you work with the data. 
