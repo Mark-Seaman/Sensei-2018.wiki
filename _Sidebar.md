@@ -1,2 +1,2 @@
 # Pages
-[Design](Design)
+[App Design](Design)
