@@ -7,6 +7,7 @@ For this project to thrive we need to develop three pillars.
 Our goal is to build an organization of people that are interested in being involved in this project.
 
 **Levels of Involvement**
+
 Involvement could take on many forms.  We desire to increase involvement by adding new methods of engagement
 
 * Prospects willing to be informed
