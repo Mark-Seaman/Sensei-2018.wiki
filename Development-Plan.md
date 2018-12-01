@@ -1,8 +1,8 @@
 # Sensei Development Plan
 
-* [Business Goals](business-goals.md)
-* [Technical Goals](technical-goals.md)
-* [Time Investment](time-investment.md)
+* [Business Goals](Business-Goals)
+* [Technical Goals](Technical-Goals)
+* [Time Investment](Time-Investment)
 
 
 ## Lesson Preparation
