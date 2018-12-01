@@ -4,6 +4,6 @@ This wiki describes the development project for the Sensei Workshop.  This proje
 
 * [To Do](ToDo)
 * [App Design](App-Design)
-* [Development Plans](Development.md)
+* [Development Plans](Development-Plan)
 * [Project Lessons](Projects)
 * [Branding](Branding)
